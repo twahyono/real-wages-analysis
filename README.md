@@ -3,6 +3,12 @@
 Did workers' purchasing power actually grow between 2020 and 2024?
 
 ### How to run
+1. Open Google Colab
+2. Upload src/econ_utils.py to session storage
+4. Copy code in `real_wages.ipynb` into notebook cell
+5. Make sure to update `econ_utils.py' reference properly 
+6. Run all
+
 
 ### Conclusion
 
