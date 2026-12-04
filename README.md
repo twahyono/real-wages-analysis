@@ -1,6 +1,8 @@
-### Title and Questions
+### Real wage growth; 2020-2024
 
 Did workers' purchasing power actually grow between 2020 and 2024?
+
+The data is illustrative
 
 ### How to run
 1. Create a virtual environment and install Jupyter:
@@ -17,4 +19,12 @@ The notebook imports `src/econ_utils.py` automatically, so you don't need to cop
 
 ### Conclusion
 
-Workers' purchasing power did indeed grow between 2020 and 2024 because their real wages increased from 3,000 to approximately 3,274.34 currency units, yielding a positive real CAGR of 2.21%. Although cumulative inflation as measured by the CPI rose by 13% over this period, it was successfully outpaced by a 23.33% total increase in nominal wages.
+Yes. In this illustrative data, workers' purchasing power grew between 2020 and 2024.
+
+| | 2020 | 2024 | Total change | CAGR |
+|---|---|---|---|---|
+| Nominal wage (monthly, thousands) | 3,000 | 3,700 | +23.3% | 5.38% |
+| CPI (2020 = 100) | 100 | 113 | +13.0% | 3.10% |
+| Real wage (2020 prices) | 3,000 | 3,274 | +9.1% | 2.21% |
+
+Nominal wages grew faster than prices, so the real wage rose by 9.1% in total, or 2.21% a year. It rose in every single year, not just over the period as a whole.
