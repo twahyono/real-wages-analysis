@@ -1,0 +1,16 @@
+# Python environment and cache (the node_modules of Python)
+.venv/
+__pycache__/
+
+# Jupyter autosave folders
+.ipynb_checkpoints/
+
+# Secrets: API keys, passwords
+.env
+
+# Large data (commit small samples; document where the full data comes from)
+data/raw/*.csv
+data/processed/
+
+# OS clutter
+.DS_Store
