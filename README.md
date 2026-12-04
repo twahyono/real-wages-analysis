@@ -3,11 +3,16 @@
 Did workers' purchasing power actually grow between 2020 and 2024?
 
 ### How to run
-1. Open Google Colab
-2. Upload src/econ_utils.py to session storage
-4. Copy code in `real_wages.ipynb` into notebook cell
-5. Make sure to update `econ_utils.py' reference properly 
-6. Run all
+1. Create a virtual environment and install Jupyter:
+   ```
+   python -m venv .venv
+   .venv\Scripts\activate        # macOS/Linux: source .venv/bin/activate
+   pip install -r requirements.txt
+   ```
+2. Start Jupyter from the repo root: `jupyter notebook` (or open the notebook in VS Code)
+3. Open `notebooks/real_wages.ipynb` and Run All
+
+The notebook imports `src/econ_utils.py` automatically, so you don't need to copy any files or use Google Drive.
 
 
 ### Conclusion
